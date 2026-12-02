@@ -1,0 +1,483 @@
+{
+  "name": "Mauritius",
+  "slug": "mauritius",
+  "iso2": "MU",
+  "accent": "#EA2839",
+  "capital": "Port Louis",
+  "officialName": "Republic of Mauritius",
+  "tagline": "Port Louis desks for the Ministry of Health and the MRA",
+  "population": "≈1.3 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "French",
+    "Mauritian Creole"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Public hospital steps written for Health and Wellness",
+    "Mauritius Revenue Authority filings pointed at Finance",
+    "District routing on Mauritius plus a separate Rodrigues desk"
+  ],
+  "priorityServices": [
+    "health-wellness",
+    "education",
+    "finance",
+    "social-security",
+    "agro-industry",
+    "labour"
+  ],
+  "nationalFocus": "Sending hospital, school, and MRA tax files to the Port Louis ministry that owns them, with Rodrigues named separately.",
+  "geo": {
+    "levels": [
+      "Island",
+      "District",
+      "Village council"
+    ],
+    "regions": [
+      {
+        "name": "Mauritius",
+        "districts": [
+          {
+            "name": "Port Louis",
+            "areas": [
+              "Port Louis Centre",
+              "Ward IV",
+              "Roche Bois"
+            ]
+          },
+          {
+            "name": "Plaines Wilhems",
+            "areas": [
+              "Rose Hill",
+              "Quatre Bornes",
+              "Vacoas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rodrigues",
+        "districts": [
+          {
+            "name": "Port Mathurin",
+            "areas": [
+              "Port Mathurin",
+              "Anse aux Anglais",
+              "English Bay"
+            ]
+          },
+          {
+            "name": "La Ferme",
+            "areas": [
+              "La Ferme",
+              "Mont Lubin",
+              "Petite Butte"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister leads the Cabinet and must command the National Assembly.",
+  "executive": "President Dharam Gokhool is head of state. Prime Minister Navin Ramgoolam leads the Cabinet. Verified 2 December 2026.",
+  "repoDescription": "Mauritius citizen desk for Prime Minister Navin Ramgoolam's Cabinet, the Ministry of Health and Wellness, and the Mauritius Revenue Authority.",
+  "sources": [
+    "https://pmo.govmu.org/",
+    "https://en.wikipedia.org/wiki/Government_of_Mauritius"
+  ],
+  "ministries": [
+    {
+      "slug": "health-wellness",
+      "name": "Ministry of Health and Wellness",
+      "icon": "Stethoscope",
+      "description": "Health and Wellness runs public hospitals such as Dr A.G. Jeetoo and the regional hospitals.",
+      "services": [
+        {
+          "name": "Public hospital file",
+          "description": "A patient opens a file at a regional hospital Residents of Mauritius file this with Ministry of Health and Wellness."
+        },
+        {
+          "name": "Area health centre visit",
+          "description": "A patient attends an area health centre Residents of Mauritius file this with Ministry of Health and Wellness."
+        },
+        {
+          "name": "Overseas treatment query",
+          "description": "A patient asks whether an overseas treatment file can be opened Residents of Mauritius file this with Ministry of Health and Wellness."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Public hospital file when the applicant lives outside the main city",
+        "A Area health centre visit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Overseas treatment query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public hospital file packet, matching the civil identity record.",
+        "Scan Area health centre visit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public hospital file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a regional hospital Residents of Mauritius file this with Ministry of Health and Wellness."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public hospital file form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public hospital file at Ministry of Health and Wellness and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs state schools and the examinations syndicate Residents of Mauritius use Ministry of Education for this work.",
+      "services": [
+        {
+          "name": "State school place",
+          "description": "Parents seek a place in a state primary or secondary school Residents of Mauritius file this with Ministry of Education."
+        },
+        {
+          "name": "SC or HSC result",
+          "description": "A candidate requests an SC or HSC result Residents of Mauritius file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving districts asks for a transfer Residents of Mauritius file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts State school place when the applicant lives outside the main city",
+        "A SC or HSC result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the State school place packet, matching the civil identity record.",
+        "Scan SC or HSC result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "State school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a state primary or secondary school Residents of Mauritius file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the State school place form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge State school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance oversees the Mauritius Revenue Authority Residents of Mauritius use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "MRA taxpayer account",
+          "description": "A person or business opens an account with the Mauritius Revenue Authority Residents of Mauritius file this with Ministry of Finance."
+        },
+        {
+          "name": "Income filing",
+          "description": "A taxpayer files the income return Residents of Mauritius file this with Ministry of Finance."
+        },
+        {
+          "name": "VAT obligation",
+          "description": "A business checks whether it must register for VAT Residents of Mauritius file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts MRA taxpayer account when the applicant lives outside the main city",
+        "A Income filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on VAT obligation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the MRA taxpayer account packet, matching the civil identity record.",
+        "Scan Income filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "MRA taxpayer account",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business opens an account with the Mauritius Revenue Authority Residents of Mauritius file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the MRA taxpayer account form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge MRA taxpayer account at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-security",
+      "name": "Ministry of Social Security",
+      "icon": "HandHeart",
+      "description": "Social Security pays the basic retirement pension and social aid Residents of Mauritius use Ministry of Social Security for this work.",
+      "services": [
+        {
+          "name": "Basic retirement pension",
+          "description": "A person claims the basic retirement pension Residents of Mauritius file this with Ministry of Social Security."
+        },
+        {
+          "name": "Social aid application",
+          "description": "A household applies for social aid Residents of Mauritius file this with Ministry of Social Security."
+        },
+        {
+          "name": "Invalidity pension",
+          "description": "A person applies for an invalidity pension Residents of Mauritius file this with Ministry of Social Security."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Basic retirement pension when the applicant lives outside the main city",
+        "A Social aid application file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Invalidity pension after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Basic retirement pension packet, matching the civil identity record.",
+        "Scan Social aid application supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Basic retirement pension",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person claims the basic retirement pension Residents of Mauritius file this with Ministry of Social Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Basic retirement pension form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Basic retirement pension at Ministry of Social Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agro-industry",
+      "name": "Ministry of Agro-Industry",
+      "icon": "Wheat",
+      "description": "Agro-Industry covers planters, livestock, and food safety Residents of Mauritius use Ministry of Agro-Industry for this work.",
+      "services": [
+        {
+          "name": "Planter card",
+          "description": "A planter updates the planter card Residents of Mauritius file this with Ministry of Agro-Industry."
+        },
+        {
+          "name": "Tea or sugar small-planter query",
+          "description": "A small planter asks which support is open Residents of Mauritius file this with Ministry of Agro-Industry."
+        },
+        {
+          "name": "Livestock permit",
+          "description": "A keeper asks which livestock permit is required Residents of Mauritius file this with Ministry of Agro-Industry."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Planter card when the applicant lives outside the main city",
+        "A Tea or sugar small-planter query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Planter card packet, matching the civil identity record.",
+        "Scan Tea or sugar small-planter query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Planter card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A planter updates the planter card Residents of Mauritius file this with Ministry of Agro-Industry."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Planter card form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Planter card at Ministry of Agro-Industry and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour",
+      "icon": "Users",
+      "description": "The Ministry of Labour inspects workplaces and records employment complaints Residents of Mauritius use Ministry of Labour for this work.",
+      "services": [
+        {
+          "name": "Work permit for a foreign worker",
+          "description": "An employer asks about a work permit Residents of Mauritius file this with Ministry of Labour."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "A worker files a complaint Residents of Mauritius file this with Ministry of Labour."
+        },
+        {
+          "name": "Severance query",
+          "description": "A dismissed worker asks about severance Residents of Mauritius file this with Ministry of Labour."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Work permit for a foreign worker when the applicant lives outside the main city",
+        "A Labour complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Severance query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Work permit for a foreign worker packet, matching the civil identity record.",
+        "Scan Labour complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Work permit for a foreign worker",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An employer asks about a work permit Residents of Mauritius file this with Ministry of Labour."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Work permit for a foreign worker form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Work permit for a foreign worker at Ministry of Labour and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government",
+      "name": "Ministry of Local Government",
+      "icon": "Landmark",
+      "description": "Local Government supervises municipal and district councils Residents of Mauritius use Ministry of Local Government for this work.",
+      "services": [
+        {
+          "name": "Municipal rate",
+          "description": "A property owner asks the municipal council about rates Residents of Mauritius file this with Ministry of Local Government."
+        },
+        {
+          "name": "Building permit",
+          "description": "An owner applies for a building permit Residents of Mauritius file this with Ministry of Local Government."
+        },
+        {
+          "name": "Market stall fee",
+          "description": "A trader asks which council collects the stall fee Residents of Mauritius file this with Ministry of Local Government."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Municipal rate when the applicant lives outside the main city",
+        "A Building permit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Market stall fee after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Municipal rate packet, matching the civil identity record.",
+        "Scan Building permit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Municipal rate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A property owner asks the municipal council about rates Residents of Mauritius file this with Ministry of Local Government."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Municipal rate form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Municipal rate at Ministry of Local Government and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "blue-economy",
+      "name": "Ministry of Blue Economy",
+      "icon": "Anchor",
+      "description": "The Blue Economy ministry covers fisheries and the ocean economy Residents of Mauritius use Ministry of Blue Economy for this work.",
+      "services": [
+        {
+          "name": "Fisherman card",
+          "description": "A fisher updates the fisherman card Residents of Mauritius file this with Ministry of Blue Economy."
+        },
+        {
+          "name": "Lagoon fishing rule",
+          "description": "A fisher asks which lagoon rule applies Residents of Mauritius file this with Ministry of Blue Economy."
+        },
+        {
+          "name": "Seafood export paper",
+          "description": "An exporter asks which paper a seafood shipment needs Residents of Mauritius file this with Ministry of Blue Economy."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritius, which counter accepts Fisherman card when the applicant lives outside the main city",
+        "A Lagoon fishing rule file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Seafood export paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Fisherman card packet, matching the civil identity record.",
+        "Scan Lagoon fishing rule supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Fisherman card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A fisher updates the fisherman card Residents of Mauritius file this with Ministry of Blue Economy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Fisherman card form must match the identity document Mauritius already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Fisherman card at Ministry of Blue Economy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
